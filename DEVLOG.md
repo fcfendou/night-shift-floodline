@@ -51,3 +51,13 @@ This is **not** the OpenGame jam build. It is a separate level with new content,
 - Generated concept image (10 credits) and started HD 3D generation (70 credits).
 - Added a local Three.js orthographic render page for GLB → transparent isometric PNG.
 - Next: export the tower GLB, render it, and validate the sprite in the Floodline prototype.
+
+### 2026-12-06 (later)
+
+- Tripothon creator registration submitted (Individual, 25,000 Studio Credits requested).
+- The HD tower model finished in Tripo Studio: “communication tower 3d model”, 2,542,000 vertices.
+- Tripo’s free plan does not allow GLB export (Pro subscription required), so the build uses Tripo Studio’s official 3D render thumbnail as the transparent Floodline HQ sprite. The Studio model page and thumbnail are kept as proof.
+- Built the first **Chapter Zero: Floodline** mode: one 3-minute shift, rising river stages, three bridges, a fourth BOAT unit, flood-rescue calls, and the Tripo tower as the dispatch HQ.
+- Public build: https://fcfendou.github.io/night-shift-floodline/?mode=floodline
+- Source/devlog: https://github.com/fcfendou/night-shift-floodline
+- Next (January): record the 30–90 second Beyond Chapter Zero trailer, add Tripo proof screenshots, final playtest, and submit on the Tripothon portal when it opens on 2027-01-01.
